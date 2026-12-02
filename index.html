@@ -2,102 +2,39 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#07040f">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Аркада">
-  <meta name="description" content="Неоновая аркада: 27 мини-игр, игры с друзьями по сети, музыка и рейтинг — прямо в браузере">
-  <title>Аркада 🕹️</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon-192.png" type="image/png">
-  <link rel="apple-touch-icon" href="icons/icon-180.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Nunito:wght@600;700;800;900&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=15">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Аркада переехала 🕹️</title>
+  <link rel="canonical" href="https://4ixnyata.github.io/">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #07040f; color: #f4eeff; font: 800 18px system-ui, sans-serif; text-align: center; padding: 20px; box-sizing: border-box; }
+    a { color: #ff3df2; }
+  </style>
 </head>
 <body>
-  <!-- Фон: неоновый закат и бегущая сетка -->
-  <div class="bg" aria-hidden="true"><div class="sun"></div><div class="grid"></div></div>
-
-  <!-- Главная: четыре раздела (наполняет js/app.js) -->
-  <main id="home" class="home">
-    <section class="tab" data-tab="games">
-      <header class="hero">
-        <button id="sound" class="icon-btn sound" type="button" aria-label="Звук">🔊</button>
-        <h1 class="logo">АРКАДА</h1>
-        <p class="tag">игры · музыка · рейтинг</p>
-      </header>
-      <div class="h-tools"></div>
-      <div class="h-rows"></div>
-      <nav id="cards" class="cards" aria-label="Игры"></nav>
-      <p class="foot">insert coin 🪙</p>
-    </section>
-    <section class="tab" data-tab="music" hidden></section>
-    <section class="tab" data-tab="top" hidden></section>
-    <section class="tab" data-tab="me" hidden></section>
-  </main>
-
-  <!-- Мини-плеер (снизу; в игре — по кнопке 🎵) -->
-  <div id="player" class="player" hidden></div>
-  <!-- Большой плеер «Сейчас играет» -->
-  <div id="fullplayer" class="fp" hidden></div>
-  <!-- Нижнее меню -->
-  <nav id="tabbar" class="tabbar" aria-label="Разделы"></nav>
-
-  <!-- Экран игры: верхняя панель, поле, кнопки управления -->
-  <section id="game" class="game" hidden>
-    <div class="bar">
-      <button class="icon-btn g-back" type="button" aria-label="В меню">←</button>
-      <h2 class="g-title"></h2>
-      <div class="chip g-score"><i></i><b>0</b></div>
-      <div class="chip g-best">🏆<b>—</b></div>
-      <button class="icon-btn g-mus" type="button" aria-label="Музыка">🎵</button>
-      <button class="icon-btn g-pause" type="button" aria-label="Пауза" disabled>⏸</button>
-    </div>
-    <div class="stage">
-      <div class="g-root"></div>
-      <div class="g-msg" hidden></div>
-    </div>
-    <div class="g-controls"></div>
-    <div class="g-keys pc-only" hidden></div>
-  </section>
-
-  <!-- Порядок скриптов = порядок карточек в меню -->
-  <script src="js/core.js?v=10"></script>
-  <script src="js/net.js?v=12"></script>
-  <script src="js/games/pixelrun.js?v=8"></script>
-  <script src="js/games/snake.js?v=8"></script>
-  <script src="js/games/mines.js?v=8"></script>
-  <script src="js/games/blocks.js?v=8"></script>
-  <script src="js/games/g2048.js?v=8"></script>
-  <script src="js/games/match3.js?v=8"></script>
-  <script src="js/games/fruit.js?v=8"></script>
-  <script src="js/games/breakout.js?v=8"></script>
-  <script src="js/games/runner.js?v=8"></script>
-  <script src="js/games/space.js?v=8"></script>
-  <script src="js/games/tower.js?v=8"></script>
-  <script src="js/games/stack.js?v=8"></script>
-  <script src="js/games/jump.js?v=8"></script>
-  <script src="js/games/hockey.js?v=8"></script>
-  <script src="js/games/four.js?v=8"></script>
-  <script src="js/games/sort.js?v=8"></script>
-  <script src="js/games/words.js?v=8"></script>
-  <script src="js/games/paint.js?v=8"></script>
-  <script src="js/games/ttt.js?v=8"></script>
-  <script src="js/games/piano.js?v=9"></script>
-  <script src="js/cards.js?v=13"></script>
-  <script src="js/games/durak.js?v=9"></script>
-  <script src="js/games/raduga.js?v=9"></script>
-  <script src="js/games/blackjack.js?v=9"></script>
-  <script src="js/board.js?v=1"></script>
-  <script src="js/games/chess.js?v=1"></script>
-  <script src="js/games/checkers.js?v=1"></script>
-  <script src="js/games/nardy.js?v=1"></script>
-  <script src="js/games/salon.js?v=1"></script>
-  <script src="js/cloud.js?v=2"></script>
-  <script src="js/app.js?v=2"></script>
+  <p>Аркада переехала 🚀<br><a href="https://4ixnyata.github.io/">4ixnyata.github.io</a></p>
+  <script>
+    // Сайт переехал. Забираем сохранения этого адреса (рекорды, монетки, лайки) и передаём на новый.
+    (function () {
+      var NEW = "https://4ixnyata.github.io/";
+      var hash = location.hash && location.hash.indexOf("#import=") !== 0 ? location.hash : "";
+      var payload = "";
+      try {
+        if (!localStorage.getItem("arcade-moved")) {
+          var o = {}, n = 0;
+          for (var i = 0; i < localStorage.length; i++) {
+            var k = localStorage.key(i);
+            if (k && k.indexOf("arcade-") === 0) { o[k] = localStorage.getItem(k); n++; }
+          }
+          if (n) payload = "#import=" + btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_");
+          localStorage.setItem("arcade-moved", "1");
+        }
+      } catch (e) { /* нет доступа к хранилищу */ }
+      // Старый service worker больше не нужен
+      try { navigator.serviceWorker && navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }); } catch (e) {}
+      try { caches && caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); }); } catch (e) {}
+      location.replace(NEW + (payload || hash));
+    })();
+  </script>
 </body>
 </html>
